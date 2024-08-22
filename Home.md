@@ -1,6 +1,6 @@
-1. Formation of Election Students Association.
+1. Formation of Elected Students Association.
 2. Dedicated Prayer Room.
-3. Renovation of Washrooms.
+3. Renovation of Washrooms (Handwash, Latches, Light)
 4. Canteen Improvement(insufficient amount of food at times, bad quality of food with high pricing, non working basins, non-cooperative staff)
 5. Fixture of Equipments in Lecture Hall(Projector, Mic, Fan)
 6. Transportation from Birdem 1 to Birdem 2 and vice versa for all Batches
