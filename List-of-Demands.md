@@ -12,3 +12,4 @@
 12. Playing Field.
 13. CCTV cameras.
 14. Discount for IMC students/parents for treatment in BIRDEM.
+15. Fridge for Storing Blood.
